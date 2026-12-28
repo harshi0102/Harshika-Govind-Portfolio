@@ -191,3 +191,13 @@
 @media(max-width:1050px) and (min-width:801px){.header-inner .brand-name small{max-width:180px}}
 @media(max-width:900px) and (min-width:801px){.header-inner .brand-name small{max-width:150px}}
 @media(max-width:520px){.header-inner .brand-name small{max-width:205px;font-size:8px;letter-spacing:.08em}}
+
+
+/* Xpert EA Builder — illustrative strategy-building workflow. */
+.ea-builder-art{--art:#152e61;--art2:#385da6}
+.ea-builder-illustration{min-width:0}
+.builder-flow{display:grid;gap:5px;min-width:0}
+.builder-step{position:relative;display:flex;align-items:center;gap:4px;min-width:0;line-height:1.2;padding:5px 4px;border:1px solid #ffffff40;border-radius:4px;background:#ffffff18;color:#f2f6ff;font-size:clamp(8px,.95vw,11px);font-weight:700}
+.builder-step i{display:block;width:5px;height:5px;flex:0 0 5px;border-radius:50%;background:#ff9bad}
+.builder-step:not(:last-child):after{content:"";position:absolute;width:1px;height:5px;bottom:-6px;left:6px;background:#ffffff80}
+@media(max-width:1050px) and (min-width:801px){.builder-flow{gap:3px}.builder-step{padding:3px;font-size:8px}.builder-step:not(:last-child):after{height:3px;bottom:-4px}}
