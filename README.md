@@ -1,52 +1,65 @@
-# Harshika Govind — .NET Full Stack Developer & Quant Algo Developer
+# Harshika Govind | .NET Full Stack Developer & Quant Algo Developer
 
-A responsive, accessible, dependency-free portfolio website. Built using HTML, CSS and JavaScript, with locally hosted fonts, supplied portfolio imagery and a downloadable CV. Includes project filters, mobile navigation, professional certificate verification cards, published MQL5 Expert Advisor listings, direct contact links, and the live and source-code links available in the supplied portfolio and CV.
+[**View My Live Portfolio**](https://harshika-govind-portfolio.vercel.app/) · [Download CV](resume/Harshika_Govind_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/harshikagovind/) · [GitHub](https://github.com/harshi0102)
 
-## Preview locally
+## About Me
 
-Open `index.html` in a browser or, if Python 3 is installed, run:
+I am a .NET full stack developer and quantitative algorithmic developer based in Delhi, India. I build responsive web applications, REST APIs, database-driven systems, and automated trading strategies for MetaTrader 5. My work combines modern frontend development, backend engineering, cloud deployment, and MQL5 Expert Advisor development.
 
-```sh
+## Portfolio
+
+This responsive portfolio brings together my deployed applications, GitHub project repositories, Expert Advisors, technical skills, professional experience, certifications, and downloadable CV.
+
+## Selected Projects
+
+| Project | Description | Technology | Links |
+| --- | --- | --- | --- |
+| **CRM Xpert** | Customer relationship management, sales pipelines, lead conversion and analytics | .NET 10, ASP.NET Core, Next.js 15, PostgreSQL, SignalR | [Live](https://crm-xpert-dot-net-next-js.vercel.app/) · [GitHub](https://github.com/harshi0102/CRM-Xpert-DotNet-NextJS) |
+| **HireTrack** | Recruitment and applicant tracking system with candidate management and recruitment workflows | .NET 10, ASP.NET Core, Next.js 16, SQLite, EF Core | [Live](https://hire-track-dot-net-next-js.vercel.app/) · [GitHub](https://github.com/harshi0102/HireTrack-DotNet-NextJS) |
+| **Sales Dashboard** | Interactive sales analytics and configurable data visualizations | Next.js, TypeScript, Recharts, Supabase | [Live](https://sales-dashboard-one-beta.vercel.app/dashboard) · [GitHub](https://github.com/harshi0102/sales-dashboard) |
+| **SongPlaylister** | Playlist discovery and submission platform for independent artists | JavaScript, HTML, CSS, Supabase | [Live](https://songplaylister.store/screens/playlist-directory/PlaylistDirectory.html) |
+| **Xpert Trading Systems** | Automated trading tools and quantitative strategy information | JavaScript, responsive CSS, MQL5 | [Live](https://xperttradingsystems.com/) |
+| **Xpert EA Builder** | Strategy builder for configuring MetaTrader 5 Expert Advisor rules and risk settings | JavaScript, HTML, CSS, Supabase, MQL5 | [Live](https://xperteabuilder.com/screens/home/Home.html) |
+| **World Weather App** | Weather application | React, Redux, JavaScript | [GitHub](https://github.com/harshi0102/react-redux-capstone) |
+| **Spotify Musical Website** | Music-themed web project | JavaScript, HTML, CSS | [GitHub](https://github.com/harshi0102/JS-Capstone-Project) |
+| **Bookstore App** | Book-list application | JavaScript, ES6, HTML, CSS | [GitHub](https://github.com/harshi0102/AwesomeBooks-ES6) |
+
+## Quantitative & Algorithmic Development
+
+I develop and publish Expert Advisors for MetaTrader 5 using MQL5, with a focus on rule-based strategies, technical indicators, historical backtesting, automated execution, and configurable risk management.
+
+Explore my published work on my [MQL5 Market seller profile](https://www.mql5.com/en/users/harshika0102/seller).
+
+## Technical Skills
+
+- **Backend:** C#, .NET, ASP.NET Core Web API, Entity Framework Core, REST APIs, Node.js, Python
+- **Frontend:** Next.js, React, TypeScript, JavaScript, Redux, HTML5, CSS3, Tailwind CSS
+- **Databases:** PostgreSQL, SQLite, Supabase, MySQL, MongoDB
+- **Quant Algo:** MQL5, MQL4, MetaTrader 5, MetaEditor, Strategy Tester, backtesting and risk controls
+- **Tools & Deployment:** Git, GitHub, Docker, Railway, Vercel, Linux
+
+## About This Repository
+
+The portfolio itself is built with HTML, CSS, and JavaScript. It includes responsive layouts, project filtering, mobile navigation, subtle animations with reduced-motion support, locally hosted assets, and links to published Expert Advisors and credentials.
+
+### Local Preview
+
+Open `index.html` in a browser, or start a local server from the project root:
+
+```bash
 python -m http.server 8000
 ```
 
-Visit http://localhost:8000. No npm installation or environment variables are required.
+Visit [http://localhost:8000](http://localhost:8000). No npm installation or environment variables are required.
 
-## Push to GitHub
+### Deployment
 
-1. Create an empty repository named `harshika-govind-portfolio` in your GitHub account. Do not initialize it with a README if you follow the commands below.
-2. Extract the ZIP, then open PowerShell or Command Prompt inside the extracted folder (where `index.html` and `vercel.json` are).
-3. Run:
+The portfolio is hosted on Vercel. For a Git-connected project, pushes to the configured production branch trigger production deployments.
 
-```sh
-git init
-git add .
-git commit -m "Create professional developer portfolio"
-git branch -M main
-git remote add origin https://github.com/harshi0102/harshika-govind-portfolio.git
-git push -u origin main
-```
+## Connect With Me
 
-If using another repository name, replace the URL above with your repository's actual URL.
-
-## Deploy to Vercel
-
-- Sign in to Vercel and import the GitHub repository as a new project.
-- Select **Other** as the framework preset.
-- Set the root directory to the folder containing `index.html`.
-- No build or install command is required. Leave them blank; if asked for an output directory, use `.` (the project root).
-- Deploy. The deployment URL will be assigned by Vercel.
-- Later Git pushes can trigger redeployments through the Git integration.
-
-Alternatively, from the project folder, use `npx vercel` for the initial deployment and `npx vercel --prod` for production.
-
-## Updating content
-
-- Edit `index.html` to update project, experience, skills and contact details.
-- Replace `resume/Harshika_Govind_CV.pdf` with a newer public CV, keeping the filename unchanged.
-- Edit `assets/styles.css` for theme and layouts.
-- The project architecture artwork presents the tech stack, not actual interface screenshots. Portfolio project images are illustrative visuals carried over from the supplied original site.
-- External destinations are taken from the supplied materials; direct live and source-code links are included where available. Agency archive links are identified separately. No mock GitHub or live URLs are used.
-- The phone number and CV are intentionally public on deployment, as requested; review before publishing.
-
-The supplied DM Sans and Playfair Display font license files are in `assets/fonts/`.
+- **Portfolio:** [harshika-govind-portfolio.vercel.app](https://harshika-govind-portfolio.vercel.app/)
+- **LinkedIn:** [Harshika Govind](https://www.linkedin.com/in/harshikagovind/)
+- **GitHub:** [harshi0102](https://github.com/harshi0102)
+- **MQL5:** [harshika0102](https://www.mql5.com/en/users/harshika0102/seller)
+- **Email:** [harshika0102@gmail.com](mailto:harshika0102@gmail.com)
